@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fina Afiyah Kirana — a little corner of the internet</title>
+<meta name="description" content="Personal website of Fina Afiyah Kirana: accounting, technology, writing, and curiosity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="bunny" stroke="#4a2a1b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="34" cy="24" rx="9" ry="22" fill="#fffaf0" transform="rotate(-8 34 24)"/>
+  <ellipse cx="66" cy="24" rx="9" ry="22" fill="#fffaf0" transform="rotate(8 66 24)"/>
+  <ellipse cx="34" cy="26" rx="4" ry="14" fill="#f3b8a8" stroke="none" transform="rotate(-8 34 26)"/>
+  <ellipse cx="66" cy="26" rx="4" ry="14" fill="#f3b8a8" stroke="none" transform="rotate(8 66 26)"/>
+  <ellipse cx="50" cy="72" rx="38" ry="31" fill="#fffaf0"/>
+  <path d="M26 46l-9-6v13zM26 46l9-6v13z" fill="#a7b25a" stroke-width="2.5"/>
+  <circle cx="38" cy="68" r="3.4" fill="#4a2a1b" stroke="none"/><circle cx="62" cy="68" r="3.4" fill="#4a2a1b" stroke="none"/>
+  <ellipse cx="27" cy="78" rx="6" ry="4" fill="#f3b8a8" stroke="none"/><ellipse cx="73" cy="78" rx="6" ry="4" fill="#f3b8a8" stroke="none"/>
+  <path d="M44 75q3 4 6 0q3 4 6 0" fill="none" stroke-width="2.5"/>
+</g>
+<g id="pist" stroke="#4a2a1b" stroke-width="2.5" stroke-linecap="round"><ellipse cx="20" cy="15" rx="17" ry="12" fill="#a7b25a"/><path d="M20 4q-4 11 0 22" fill="none"/></g>
+</defs></svg>
+<header class="nav" id="nav">
+  <a class="logo" href="#home">Fina Afiyah Kirana</a>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#moments">Moments</a><a href="#journal">Journal</a>
+    <a href="#currently">Currently</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="icon-btn" aria-label="Toggle dark mode">◐</button>
+  <button id="burger" class="icon-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h1><span>Hello,</span> <span>I'm Fina</span> <span>Afiyah</span> <span>Kirana.</span></h1>
+    <p class="tagline" id="tagline"></p>
+    <p class="lead" id="intro"></p>
+    <div class="btns">
+      <a class="btn solid" href="#about">Explore My World</a>
+      <a class="btn" href="#contact">Get in Touch</a>
+    </div>
+  </div>
+  <figure class="hero-photo">
+    <img id="photo" alt="Portrait of Fina Afiyah Kirana">
+    <span class="sticker">still figuring<br>things out ✿</span>
+    <svg class="doodle d1" viewBox="0 0 40 30" aria-hidden="true"><use href="#pist"/></svg>
+    <svg class="doodle d2" viewBox="0 0 40 30" aria-hidden="true"><use href="#pist"/></svg>
+    <span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✦</span>
+    <button class="bunny-btn" id="bunny" aria-label="Say hi to the bunny"><svg viewBox="0 0 100 110"><use href="#bunny"/></svg></button>
+    <span class="bubble" id="bubble" role="status" aria-live="polite"></span>
+    <figcaption class="hand" id="location"></figcaption>
+  </figure>
+</section>
+
+<section id="about" class="about">
+  <h2>A little about me</h2>
+  <div class="about-grid">
+    <div id="aboutText" class="prose"></div>
+    <aside class="note-paper"><svg class="peek" viewBox="0 0 100 110" aria-hidden="true"><use href="#bunny"/></svg><h3 class="hand" id="factsTitle"></h3><ul id="facts"></ul></aside>
+  </div>
+</section>
+
+<section id="education" class="edu">
+  <h2>Where I'm learning</h2>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Skills &amp; interests</h2>
+  <div class="skill-cols" id="skillCols"></div>
+</section>
+
+<section id="projects">
+  <h2>Projects &amp; experiences</h2>
+  <div class="chips" id="projFilter"></div>
+  <div class="proj-grid" id="projGrid"></div>
+</section>
+
+<section id="moments" class="moments">
+  <h2>Moments</h2>
+  <p class="sub">Little frames from campus life and the people around me.</p>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section id="journal" class="journal">
+  <h2>Personal Journal</h2>
+  <p class="sub">Reflections, learning notes, and ideas in progress.</p>
+  <div class="mag" id="journalGrid"></div>
+</section>
+
+<section id="currently" class="questions">
+  <h2>Currently &amp; Quotes</h2>
+  <p class="sub">Little things on my mind lately: what I'm listening to, reading, and learning, plus the lines worth keeping.</p>
+  <div class="chips" id="qFilter"></div>
+  <div class="notes" id="qGrid"></div>
+  <form class="q-form" id="qForm">
+    <input id="qText" placeholder="Add something you're into lately…" required maxlength="140" aria-label="New note">
+    <select id="qCat" aria-label="Category"></select>
+    <button class="btn solid" type="submit">Add note</button>
+  </form>
+</section>
+
+<section id="contact" class="contact">
+  <svg class="bunny-sm" viewBox="0 0 100 110" aria-hidden="true"><use href="#bunny"/></svg>
+  <h2 id="closing"></h2>
+  <div class="links" id="links"></div>
+  <a class="btn solid big" id="mailBtn" href="#">Say hello</a>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Fina Afiyah Kirana. A little corner of the internet that belongs to me.</footer>
+<button id="top" class="icon-btn" aria-label="Back to top">↑</button>
+
+<dialog id="modal"><button class="icon-btn close" id="close" aria-label="Close">✕</button><div id="modalBody"></div></dialog>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
